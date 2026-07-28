@@ -1,4 +1,8 @@
 ## Hi there 👋
+Mi nombre es Mateo, soy estudiante de Ingeniería en Computación en la Universidad de la República. A continuación voy a ir dejando proyectos personales que he desarrollado con lo aprendido durante mis estudios, y un poco mas.
+
+API'S
+- API de valor de mercado de jugadores de futbol (usando la base de datos de Transfermarkt.com)
 
 <!--
 **MateOlveira2001/MateOlveira2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
